@@ -1,0 +1,162 @@
+{
+  "heading": "Rounding Whole Numbers And Estimating",
+  "topics": [
+    {
+      "heading": "Rounding Whole Numbers And Estimating",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "On a number line between 21 and 30, the number 28 is marked. Round to the nearest 10.<br><img width='70%' src='./assests/images/1.png'>",
+    "options": [{ "text": "10" }, { "text": "20" }, { "text": "30" }, { "text": "40" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "On a number line between 31 and 40, the number 39 is marked. Round to nearest 10.<br><img width='70%' src='./assests/images/2.png'>",
+    "options": [{ "text": "30" }, { "text": "35" }, { "text": "40" }, { "text": "50" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "On a number line between 100 and 200, the number 197 is marked. Round to nearest 100.<br><img width='70%' src='./assests/images/3.png'>",
+    "options": [{ "text": "100" }, { "text": "150" }, { "text": "200" }, { "text": "250" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "On a number line between 3000 and 4000, the number 3800 is marked. Round to nearest 1000.<br><img width='70%' src='./assests/images/4.png'>",
+    "options": [{ "text": "2000" }, { "text": "3000" }, { "text": "3500" }, { "text": "4000" }],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": "On a number line between 8000 and 9000, the number 8200 is marked. Round to nearest 1000.<br><img width='70%' src='./assests/images/5.png'>",
+    "options": [{ "text": "6000" }, { "text": "7000" }, { "text": "8000" }, { "text": "9000" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Given: Round 76 to the nearest 10. Harry claims that the answer will be 70.",
+    "options": [{ "text": "True" }, { "text": "False" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Given: Round 845 to the nearest 100. Patrick claims that the answer will be 800.",
+    "options": [{ "text": "True" }, { "text": "False" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Round 988 to the nearest 100.",
+    "options": [{ "text": "900" }, { "text": "1,000" }, { "text": "950" }, { "text": "1,100" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "When rounded to the nearest hundred, which number becomes 900?",
+    "options": [{ "text": "840" }, { "text": "949" }, { "text": "951" }, { "text": "999" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Tom rounded 842 to 800 and claimed it was the nearest 10 rounding. Was he correct?",
+    "options": [{ "text": "Yes" }, { "text": "No" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "When rounding 356 to the nearest hundred, Arjun wrote 400. Riya says it should be 300. Who is correct?",
+    "options": [{ "text": "Arjun" }, { "text": "Riya" }, { "text": "Both" }, { "text": "None" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Round 4,851 to the nearest 1,000.",
+    "options": [{ "text": "4,000" }, { "text": "4,800" }, { "text": "5,000" }, { "text": "6,000" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "When rounded to the nearest hundred, which number becomes 5000?",
+    "options": [{ "text": "4,400" }, { "text": "4,900" }, { "text": "5,600" }, { "text": "5,900" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Round 7,650 to the nearest 1000.",
+    "options": [{ "text": "7,000" }, { "text": "7,500" }, { "text": "8,000" }, { "text": "9,000" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "A student rounded 368 to 300 when rounding to the nearest hundred. Is the student correct?",
+    "options": [{ "text": "Correct" }, { "text": "Incorrect" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Estimate the sum of 678 and 439 to the nearest tens.",
+    "options": [{ "text": "1100" }, { "text": "1120" }, { "text": "1200" }, { "text": "1300" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Estimate the sum of 4329 and 2976 to the nearest thousands.",
+    "options": [{ "text": "7000" }, { "text": "7200" }, { "text": "7300" }, { "text": "7400" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Estimate the difference of 804 − 397 to the nearest tens.",
+    "options": [{ "text": "400" }, { "text": "410" }, { "text": "420" }, { "text": "430" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Estimate the difference of 9,901 and 4,832 to the nearest thousands.",
+    "options": [{ "text": "4,900" }, { "text": "5,000" }, { "text": "5,100" }, { "text": "5,200" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "One water tank holds 1525 L and another holds 431 L. Estimate the total amount of water in two tanks to the nearest hundreds.<br><img width='40%' src='./assests/images/6.png'>",
+    "options": [{ "text": "1600" }, { "text": "1700" }, { "text": "1800" }, { "text": "1900" }],
+    "answer": 3
+  },
+  {
+    "questionNo": 21,
+    "question": "One book shelf has 632 books and another has 498 books. Estimate the total number of books in two shelves to the nearest tens.<br><img width='40%' src='./assests/images/7.png'>",
+    "options": [{ "text": "1000" }, { "text": "1050" }, { "text": "1100" }, { "text": "1130" }],
+    "answer": 3
+  },
+  {
+    "questionNo": 22,
+    "question": "One jug has 923 ml of juice and another has 376 ml. Estimate the total amount of juice in two jugs to the nearest hundreds.<br><img width='40%' src='./assests/images/8.png'>",
+    "options": [{ "text": "1200" }, { "text": "1300" }, { "text": "1400" }, { "text": "1500" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "A baker had 4200 g of flour. She used 829 g. Estimate the remaining flour to the nearest 100.<br><img width='40%' src='./assests/images/9.png'>",
+    "options": [{ "text": "2900" }, { "text": "3000" }, { "text": "3100" }, { "text": "3200" }],
+    "answer": 3
+  },
+  {
+    "questionNo": 24,
+    "question": "A box has 796 pencils. 498 pencils are broken. Estimate the remaining pencils to the nearest hundreds.<br><img width='40%' src='./assests/images/10.png'>",
+    "options": [{ "text": "300" }, { "text": "310" }, { "text": "320" }, { "text": "330" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": "A farmer picked 7016 apples. He sold 3659 apples. Estimate the remaining apples to the nearest thousands.<br><img width='40%' src='./assests/images/11.png'>",
+    "options": [{ "text": "3000" }, { "text": "3500" }, { "text": "4000" }, { "text": "5000" }],
+    "answer": 0
+  }
+]
+
+      
+    }
+  ]
+}
